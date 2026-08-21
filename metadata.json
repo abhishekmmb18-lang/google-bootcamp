@@ -1,0 +1,6 @@
+{
+  "name": "Google AI Bootcamp Review",
+  "description": "An interactive, playful and futuristic review website for Google AI Bootcamp with multi-step review flow, live vibe check statistics, goodies giveaway showcase, and organizer admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
